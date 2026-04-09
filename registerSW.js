@@ -1,0 +1,1 @@
+if('serviceWorker' in navigator) {window.addEventListener('load', () => {navigator.serviceWorker.register('/opoquiz-pwa/sw.js', { scope: '/opoquiz-pwa/' })})}
